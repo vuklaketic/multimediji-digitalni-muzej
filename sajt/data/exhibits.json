@@ -6,19 +6,19 @@
   "nav": [
     {
       "label": "Zbirka",
-      "href": "#zbirka"
+      "href": "/zbirka"
     },
     {
       "label": "Izložbe",
-      "href": "#izlozba"
+      "href": "/#izlozba"
     },
     {
       "label": "Vremenska linija",
-      "href": "#linija"
+      "href": "/hronologija"
     },
     {
       "label": "O muzeju",
-      "href": "#doprinos"
+      "href": "/#doprinos"
     }
   ],
   "hero": {

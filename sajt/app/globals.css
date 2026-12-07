@@ -159,3 +159,38 @@ a:focus-visible{outline:2px solid var(--lime);outline-offset:3px;border-radius:4
 @media (max-width:1100px){
   .exhibit-grid{grid-template-columns:1fr;gap:28px}
 }
+
+/* zbirka & hronologija */
+.subpage{padding-top:48px;padding-bottom:72px}
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px}
+.filter-btn{background:var(--card);color:var(--dim);border:1px solid var(--line);border-radius:8px;padding:10px 16px;cursor:pointer;transition:border-color .2s,color .2s,background .2s}
+.filter-btn:hover{border-color:var(--lime);color:var(--ink)}
+.filter-btn.is-active{background:var(--lime);color:var(--bg);border-color:var(--lime);font-weight:700}
+.zbirka-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.zbirka-thumb{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:36px 24px 20px}
+.zbirka-img{max-width:100%;max-height:150px;width:auto;height:auto;object-fit:contain;transition:transform .35s}
+.card:hover .zbirka-img{transform:scale(1.06)}
+
+.chrono-list{list-style:none;display:flex;flex-direction:column;gap:20px;border-left:1px solid var(--line);padding-left:28px;margin-left:8px}
+.chrono-item{position:relative;display:grid;grid-template-columns:96px 1fr;gap:20px;align-items:center}
+.chrono-year{font-size:20px;font-weight:700;display:flex;align-items:center;gap:12px}
+.chrono-dot{position:absolute;left:-34px;width:11px;height:11px;border-radius:2px}
+.chrono-card{display:grid;grid-template-columns:140px 1fr auto;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;transition:border-color .2s,transform .2s}
+.chrono-card:hover{border-color:#4a554a;transform:translateY(-2px)}
+.chrono-thumb{border-radius:12px;height:96px;display:flex;align-items:center;justify-content:center;padding:12px;overflow:hidden}
+.chrono-img{max-width:100%;max-height:76px;width:auto;height:auto;object-fit:contain}
+.chrono-body{display:flex;flex-direction:column;gap:6px}
+.chrono-body h2{font-size:24px;letter-spacing:-.02em}
+.chrono-arrow{font-size:22px}
+
+@media (max-width:1100px){
+  .zbirka-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:700px){
+  .zbirka-grid{grid-template-columns:1fr}
+  .chrono-list{padding-left:20px}
+  .chrono-dot{left:-26px}
+  .chrono-item{grid-template-columns:1fr;gap:8px}
+  .chrono-card{grid-template-columns:1fr;gap:14px}
+  .chrono-arrow{display:none}
+}

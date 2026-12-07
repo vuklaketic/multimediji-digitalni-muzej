@@ -1,15 +1,16 @@
+import Link from "next/link";
 import data from "@/data/exhibits.json";
 
 export default function Nav() {
   return (
-    <header className="nav wrap">
-      <a href="#top" className="brand" aria-label="RETROTEKA">
+    <header id="top" className="nav wrap">
+      <Link href="/" className="brand" aria-label="RETROTEKA">
         <PixelR />
         <span>{data.museum.name}</span>
-      </a>
+      </Link>
       <nav className="menu" aria-label="Glavna navigacija">
         {data.nav.map((n) => (
-          <a key={n.href} href={n.href}>{n.label}</a>
+          <Link key={n.href} href={n.href}>{n.label}</Link>
         ))}
       </nav>
       <div className="lang mono" aria-label="Jezik">

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import data from "@/data/exhibits.json";
 
 export default function Collection() {
@@ -9,12 +10,12 @@ export default function Collection() {
           <h2 className="h-sec">Šta čuvamo</h2>
           <p className="sub">Tri pogleda na istoriju digitalne kulture.</p>
         </div>
-        <a href="#zbirka" className="btn btn-outline sm">Svi eksponati <span>↗</span></a>
+        <Link href="/zbirka" className="btn btn-outline sm">Svi eksponati <span>↗</span></Link>
       </div>
       <div className="cards">
         {data.categories.map((c) => {
           return (
-            <a key={c.id} href={`#${c.id}`} className="card" data-card>
+            <Link key={c.id} href={`/zbirka?kategorija=${c.id}`} className="card" data-card>
               <div className="card-art" style={{ background: c.color, color: c.ink }}>
                 <span className="grid" style={{ ["--ink" as string]: c.ink }} />
                 <span className="mono tag l">{c.code}</span>
@@ -29,7 +30,7 @@ export default function Collection() {
                 </div>
                 <p className="dim">{c.text}</p>
               </div>
-            </a>
+            </Link>
           );
         })}
       </div>

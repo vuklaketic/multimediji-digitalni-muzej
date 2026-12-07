@@ -1,3 +1,4 @@
+import Link from "next/link";
 import data from "@/data/exhibits.json";
 
 export default function Timeline() {
@@ -10,7 +11,7 @@ export default function Timeline() {
             <p className="kicker mono" style={{ color: "#535c52" }}>{t.kicker}</p>
             <h2 className="h-sec dark">{t.title}</h2>
           </div>
-          <a href="#linija" className="btn btn-outline-dark sm">{t.cta} <span>↗</span></a>
+          <Link href="/hronologija" className="btn btn-outline-dark sm">{t.cta} <span>↗</span></Link>
         </div>
         <div className="miles">
           {t.items.map((m) => (
