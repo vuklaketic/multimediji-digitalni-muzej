@@ -164,6 +164,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 
 /* zbirka & hronologija */
 .subpage{padding-top:48px;padding-bottom:72px}
+.not-found{min-height:52vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px}
 .filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px}
 .filter-btn{background:var(--card);color:var(--dim);border:1px solid var(--line);border-radius:8px;padding:10px 16px;cursor:pointer;transition:border-color .2s,color .2s,background .2s}
 .filter-btn:hover{border-color:var(--lime);color:var(--ink)}
