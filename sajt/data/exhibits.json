@@ -1,0 +1,151 @@
+{
+  "museum": {
+    "name": "RETROTEKA",
+    "tagline": "Digitalni muzej računarske kulture."
+  },
+  "nav": [
+    {
+      "label": "Zbirka",
+      "href": "#zbirka"
+    },
+    {
+      "label": "Izložbe",
+      "href": "#izlozba"
+    },
+    {
+      "label": "Vremenska linija",
+      "href": "#linija"
+    },
+    {
+      "label": "O muzeju",
+      "href": "#doprinos"
+    }
+  ],
+  "hero": {
+    "index": "DIGITALNI MUZEJ RAČUNARSKE KULTURE",
+    "line1": "Budućnost",
+    "line2": "je već bila.",
+    "text": "Računari, igre i uređaji koji su promenili svakodnevicu. Digitalna zbirka koja čuva priče o njima i ljudima koji su ih koristili.",
+    "caption": "FIG. 01  /  LIČNI RAČUNAR",
+    "counter": "01 / 03"
+  },
+  "ribbon": [
+    "▸  SIGNAL AKTIVAN",
+    "01  /  RAČUNARI",
+    "02  /  VIDEO-IGRE",
+    "03  /  UREĐAJI",
+    "1970–2000"
+  ],
+  "categories": [
+    {
+      "id": "racunari",
+      "code": "RT / 01",
+      "label": "RAČUNARI",
+      "title": "Računari",
+      "text": "Od kućnih računara do prvih PC sistema.",
+      "color": "#a7ff4f",
+      "ink": "#101b0d",
+      "art": "/art/card-racunari.svg",
+      "inset": "11.76% 14.4% 9.41% 14.8%"
+    },
+    {
+      "id": "igre",
+      "code": "RT / 02",
+      "label": "VIDEO-IGRE",
+      "title": "Video-igre",
+      "text": "Od arkadnih klasika do igara za kućne računare.",
+      "color": "#8b5cf6",
+      "ink": "#21133e",
+      "art": "/art/card-igre.svg",
+      "inset": "10% 27.2% 7.06% 29.6%"
+    },
+    {
+      "id": "uredjaji",
+      "code": "RT / 03",
+      "label": "UREĐAJI",
+      "title": "Uređaji",
+      "text": "Kontroleri, mediji i periferije koje smo koristili.",
+      "color": "#4fd1ff",
+      "ink": "#082430",
+      "art": "/art/card-uredjaji.svg",
+      "inset": "2.35% 18.8% 13.53% 17.6%"
+    }
+  ],
+  "featured": {
+    "kicker": "02 / IZDVOJENA DIGITALNA IZLOŽBA",
+    "title": [
+      "Napravi svoju",
+      "Galaksiju"
+    ],
+    "text": "Kako je kućni računar iz 1983. pokrenuo kulturu samogradnje u Jugoslaviji.",
+    "cta": "Pogledaj izložbu",
+    "figLeft": "FIG. 02  /  GALAKSIJA",
+    "figRight": "1983  /  SFRJ"
+  },
+  "timeline": {
+    "kicker": "03 / VREMENSKA LINIJA",
+    "title": "Godine koje su nas promenile",
+    "cta": "Otvori hronologiju",
+    "footLeft": "IZABRANI DOGAĐAJI",
+    "footRight": "1977 — 1991",
+    "items": [
+      {
+        "year": "1977",
+        "title": "Kućni računar",
+        "text": "Apple II predstavlja računar kao uređaj za dom i školu.",
+        "color": "#648a35"
+      },
+      {
+        "year": "1983",
+        "title": "Galaksija",
+        "text": "Planovi za samogradnju objavljeni su u časopisu Računari u vašoj kući.",
+        "color": "#6740b7"
+      },
+      {
+        "year": "1989",
+        "title": "Igre u džepu",
+        "text": "Nintendo Game Boy popularizuje prenosive konzole sa zamenljivim igrama.",
+        "color": "#1683a6"
+      },
+      {
+        "year": "1991",
+        "title": "Veb postaje javan",
+        "text": "Prva stranica opisuje World Wide Web i kako mu se može pristupiti.",
+        "color": "#be4c1b"
+      }
+    ]
+  },
+  "invite": {
+    "kicker": "04 / DOPRINESI ZBIRCI",
+    "title": "Šta čuvaš na tavanu?",
+    "text": "Podeli fotografiju, dokumentaciju ili priču o svom prvom računaru.",
+    "cta": "Predloži eksponat"
+  },
+  "footer": {
+    "columns": [
+      {
+        "title": "ISTRAŽI",
+        "links": [
+          "Zbirka",
+          "Izložbe"
+        ]
+      },
+      {
+        "title": "O MUZEJU",
+        "links": [
+          "O projektu",
+          "Doprinesi zbirci"
+        ]
+      },
+      {
+        "title": "JEZIK",
+        "links": [
+          "Srpski",
+          "English"
+        ]
+      }
+    ],
+    "credit": "RETROTEKA / DIGITALNI ARHIV",
+    "top": "NA VRH ↑"
+  }
+}

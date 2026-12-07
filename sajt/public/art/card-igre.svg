@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="110.5" height="143.5" viewBox="0 0 110.5 143.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group">
+<path id="Vector" d="M11.25 5.25H94.25L109.25 18.25V121.25L92.25 140.25H11.25V5.25Z" fill="#543795" stroke-width="2.5" stroke-linejoin="round" stroke="#201139"/>
+<path id="Vector_2" d="M1.25 1.25H91.25V123.25C91.25 133.25 84.25 139.583 70.25 142.25H1.25V1.25Z" fill="#D8C5FF" stroke-width="2.5" stroke-linejoin="round" stroke="#201139"/>
+<path id="Vector_3" d="M73.25 11.25H19.25C14.8317 11.25 11.25 14.8317 11.25 19.25V66.25C11.25 70.6683 14.8317 74.25 19.25 74.25H73.25C77.6683 74.25 81.25 70.6683 81.25 66.25V19.25C81.25 14.8317 77.6683 11.25 73.25 11.25Z" fill="#4C366E" stroke-width="2.5" stroke-linejoin="round" stroke="#201139"/>
+<path id="Vector_4" d="M66.25 20.25H25.25C23.0409 20.25 21.25 22.0409 21.25 24.25V59.25C21.25 61.4591 23.0409 63.25 25.25 63.25H66.25C68.4591 63.25 70.25 61.4591 70.25 59.25V24.25C70.25 22.0409 68.4591 20.25 66.25 20.25Z" fill="#B7E59B" stroke-width="2.5" stroke-linejoin="round" stroke="#201139"/>
+<path id="Vector_5" d="M28.25 52.25H38.25V43.25H47.25V35.25H62.25" stroke-width="2.5" stroke-linejoin="round" stroke="#4B674A"/>
+<path id="Vector_6" d="M20.25 86.25H29.25V94.25H37.25V103.25H29.25V111.25H20.25V103.25H12.25V94.25H20.25V86.25Z" fill="#2C2042" stroke-width="2.5" stroke-linejoin="round" stroke="#201139"/>
+<path id="Vector_7" d="M69.25 101.25C72.5637 101.25 75.25 98.5637 75.25 95.25C75.25 91.9363 72.5637 89.25 69.25 89.25C65.9363 89.25 63.25 91.9363 63.25 95.25C63.25 98.5637 65.9363 101.25 69.25 101.25Z" fill="#8B5CF6" stroke-width="2.5" stroke-linejoin="round" stroke="#201139"/>
+<path id="Vector_8" d="M56.25 109.25C59.0114 109.25 61.25 107.011 61.25 104.25C61.25 101.489 59.0114 99.25 56.25 99.25C53.4886 99.25 51.25 101.489 51.25 104.25C51.25 107.011 53.4886 109.25 56.25 109.25Z" fill="#8B5CF6" stroke-width="2.5" stroke-linejoin="round" stroke="#201139"/>
+<g id="Vector_9">
+<path d="M66.25 123.25L75.25 116.25ZM69.25 128.25L78.25 121.25ZM74.25 132.25L83.25 125.25Z" fill="black"/>
+<path d="M66.25 123.25L75.25 116.25M69.25 128.25L78.25 121.25M74.25 132.25L83.25 125.25" stroke-width="2.5" stroke-linejoin="round" stroke="#201139"/>
+</g>
+</g>
+</svg>

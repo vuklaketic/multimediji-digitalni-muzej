@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="161.5" height="144.25" viewBox="0 0 161.5 144.25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group">
+<path id="Vector" d="M83.25 82V25C83.25 15.6667 87.9167 11 97.25 11H118.25C126.25 11 130.25 7.33333 130.25 0" stroke-width="2.5" stroke-linejoin="round" stroke="#092532"/>
+<path id="Vector_2" d="M4.25 87H160.25V130L151.25 143H12.25L4.25 131V87Z" fill="#3D86A0" stroke-width="2.5" stroke-linejoin="round" stroke="#092532"/>
+<path id="Vector_3" d="M144.25 79H13.25C6.62258 79 1.25 84.3726 1.25 91V115C1.25 121.627 6.62258 127 13.25 127H144.25C150.877 127 156.25 121.627 156.25 115V91C156.25 84.3726 150.877 79 144.25 79Z" fill="#BEF0FE" stroke-width="2.5" stroke-linejoin="round" stroke="#092532"/>
+<path id="Vector_4" d="M29.25 90H40.25V100H50.25V110H40.25V120H29.25V110H19.25V100H29.25V90Z" fill="#122F3A" stroke-width="2.5" stroke-linejoin="round" stroke="#092532"/>
+<path id="Vector_5" d="M115.25 116C119.668 116 123.25 112.418 123.25 108C123.25 103.582 119.668 100 115.25 100C110.832 100 107.25 103.582 107.25 108C107.25 112.418 110.832 116 115.25 116Z" fill="#FF7A3D" stroke-width="2.5" stroke-linejoin="round" stroke="#092532"/>
+<path id="Vector_6" d="M134.25 107C138.668 107 142.25 103.418 142.25 99C142.25 94.5817 138.668 91 134.25 91C129.832 91 126.25 94.5817 126.25 99C126.25 103.418 129.832 107 134.25 107Z" fill="#FF7A3D" stroke-width="2.5" stroke-linejoin="round" stroke="#092532"/>
+<g id="Vector_7">
+<path d="M67.25 106H76.25ZM84.25 106H93.25Z" fill="black"/>
+<path d="M67.25 106H76.25M84.25 106H93.25" stroke-width="2.5" stroke-linejoin="round" stroke="#092532"/>
+</g>
+</g>
+</svg>
