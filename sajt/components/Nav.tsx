@@ -4,6 +4,7 @@ import data from "@/data/exhibits.json";
 export default function Nav() {
   return (
     <>
+      <a href="#main-content" className="skip-link">Preskoči na sadržaj</a>
       <header id="top" className="nav wrap">
         <Link href="/" className="brand" aria-label="RETROTEKA">
           <PixelR />
