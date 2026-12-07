@@ -3,21 +3,28 @@ import data from "@/data/exhibits.json";
 
 export default function Nav() {
   return (
-    <header id="top" className="nav wrap">
-      <Link href="/" className="brand" aria-label="RETROTEKA">
-        <PixelR />
-        <span>{data.museum.name}</span>
-      </Link>
-      <nav className="menu" aria-label="Glavna navigacija">
+    <>
+      <header id="top" className="nav wrap">
+        <Link href="/" className="brand" aria-label="RETROTEKA">
+          <PixelR />
+          <span>{data.museum.name}</span>
+        </Link>
+        <nav className="menu" aria-label="Glavna navigacija">
+          {data.nav.map((n) => (
+            <Link key={n.href} href={n.href}>{n.label}</Link>
+          ))}
+        </nav>
+        <div className="lang mono" aria-label="Jezik">
+          <span className="acc">SR</span>
+          <span className="dim">/ EN</span>
+        </div>
+      </header>
+      <nav className="mobile-menu wrap" aria-label="Mobilna navigacija">
         {data.nav.map((n) => (
-          <Link key={n.href} href={n.href}>{n.label}</Link>
+          <Link key={n.href} href={n.href} className="mono">{n.label}</Link>
         ))}
       </nav>
-      <div className="lang mono" aria-label="Jezik">
-        <span className="acc">SR</span>
-        <span className="dim">/ EN</span>
-      </div>
-    </header>
+    </>
   );
 }
 

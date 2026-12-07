@@ -186,7 +186,14 @@ a:focus-visible{outline:2px solid var(--lime);outline-offset:3px;border-radius:4
 @media (max-width:1100px){
   .zbirka-grid{grid-template-columns:repeat(2,1fr)}
 }
+.mobile-menu{display:none}
 @media (max-width:700px){
+  .mobile-menu{display:flex;gap:16px;overflow-x:auto;padding-top:12px;padding-bottom:12px;border-bottom:1px solid var(--line);white-space:nowrap;scrollbar-width:none}
+  .mobile-menu::-webkit-scrollbar{display:none}
+  .mobile-menu a{color:var(--dim);font-size:12px}
+  .mobile-menu a:hover{color:var(--lime)}
+  .exhibit-frame{min-height:260px;padding:18px}
+  .foot-bot{flex-wrap:wrap;gap:8px}
   .zbirka-grid{grid-template-columns:1fr}
   .chrono-list{padding-left:20px}
   .chrono-dot{left:-26px}
