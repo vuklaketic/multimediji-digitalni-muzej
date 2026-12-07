@@ -1,3 +1,4 @@
+import Link from "next/link";
 import data from "@/data/exhibits.json";
 
 export default function Invite() {
@@ -13,7 +14,7 @@ export default function Invite() {
         <span className="motif" aria-hidden="true">
           {Array.from({ length: 15 }).map((_, k) => (<i key={k} />))}
         </span>
-        <a href="#doprinos" className="btn btn-dark">{i.cta} <span>↗</span></a>
+        <Link href="/predlozi" className="btn btn-dark">{i.cta} <span>↗</span></Link>
       </div>
     </section>
   );
