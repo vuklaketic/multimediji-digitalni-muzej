@@ -147,5 +147,37 @@
     ],
     "credit": "RETROTEKA / DIGITALNI ARHIV",
     "top": "NA VRH ↑"
-  }
+  },
+  "exhibits": [
+    {
+      "slug": "galaksija",
+      "kategorija": "racunari",
+      "naziv": "Galaksija",
+      "godina": "1983",
+      "opis": "Kućni računar za samogradnju koji je konstruisao Voja Antonić i objavio u specijalnom izdanju časopisa Računari u vašoj kući. Hiljade entuzijasta širom Jugoslavije sastavilo je svoj primerak kod kuće.",
+      "slika": "/art/gal-case.svg",
+      "audio": "",
+      "video": ""
+    },
+    {
+      "slug": "pac-man",
+      "kategorija": "igre",
+      "naziv": "Pac-Man",
+      "godina": "1980",
+      "opis": "Arkadni klasik kompanije Namco koji je uveo prepoznatljive likove i lavirintsku igru u masovnu kulturu. Postao je jedan od prvih globalnih fenomena video-igara.",
+      "slika": "/art/card-igre.svg",
+      "audio": "",
+      "video": ""
+    },
+    {
+      "slug": "sony-walkman-tps-l2",
+      "kategorija": "uredjaji",
+      "naziv": "Sony Walkman TPS-L2",
+      "godina": "1979",
+      "opis": "Prvi prenosivi kasetni plejer za lično slušanje muzike u pokretu. Promenio je način na koji ljudi doživljavaju zvuk u javnom prostoru.",
+      "slika": "/art/card-uredjaji.svg",
+      "audio": "",
+      "video": ""
+    }
+  ]
 }

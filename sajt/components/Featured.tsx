@@ -9,7 +9,7 @@ export default function Featured() {
           <p className="mono" style={{ color: "#d7c5ff" }}>{f.kicker}</p>
           <h2 className="h-feat">{f.title[0]}<br />{f.title[1]}</h2>
           <p className="feat-text">{f.text}</p>
-          <a href="#izlozba" className="btn btn-outline sm">{f.cta} <span>↗</span></a>
+          <a href="/eksponat/galaksija" className="btn btn-outline sm">{f.cta} <span>↗</span></a>
         </div>
         <div className="feat-display">
           <div className="feat-art" data-explode>
