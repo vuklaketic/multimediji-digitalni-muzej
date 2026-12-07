@@ -8,17 +8,17 @@ Projekat iz predmeta **Multimediji** (FON, 2026/27): animirani, responzivni sajt
 |---|---|---|
 | 1 | Vuk Laketić | Razvoj sajta i animacija (React/Next.js, GSAP), testiranje na mobilnom, objava na internetu |
 | 2 | Dana Obradović | Obrada fotografija eksponata (Photoshop), tekstovi o eksponatima |
-| 3 | Katarina Pajdaković | Audio opisi eksponata, zvučni efekti i muzika (Audacity), voiceover |
-| 4 | Andrija Zečević | Dizajn u Figmi, vizuelni identitet muzeja i logo (Illustrator), paleta boja i tipografija |
+| 3 | Katarina Pajdaković | Dizajn u Figmi, vizuelni identitet muzeja i logo (Illustrator), paleta boja i tipografija |
+| 4 | Andrija Zečević | Audio opisi eksponata, zvučni efekti i muzika (Audacity), voiceover |
 | 5 | Filip Popović | Kratki video prilozi o eksponatima i uvodni video (Premiere Pro / CapCut) |
 
 ## Struktura repozitorijuma
 
 | Folder | Šta ide unutra | Ko |
 |---|---|---|
-| dizajn/ | Logo, paleta, tipografija, izvozi iz Figme (SVG/PNG) | Andrija |
+| dizajn/ | Logo, paleta, tipografija, izvozi iz Figme (SVG/PNG) | Katarina |
 | fotografije/ | Obrađene fotografije eksponata (optimizovane za web) | Dana |
-| audio/ | Audio opisi, zvučni efekti, muzika (MP3/OGG) | Katarina |
+| audio/ | Audio opisi, zvučni efekti, muzika (MP3/OGG) | Andrija |
 | video/ | Kratki video prilozi i uvodni video (MP4/WebM) | Filip |
 | sajt/ | Izvorni kod sajta | Vuk |
 
