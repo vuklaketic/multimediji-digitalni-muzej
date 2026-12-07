@@ -150,6 +150,36 @@
   },
   "exhibits": [
     {
+      "slug": "apple-ii",
+      "kategorija": "racunari",
+      "naziv": "Apple II",
+      "godina": "1977",
+      "opis": "Jedan od prvih uspešnih masovno proizvedenih ličnih računara sa prikazom u boji i ugrađenim BASIC interpreterom. Postavio je standard za kućne i školske računare.",
+      "slika": "/art/hero-screen.svg",
+      "audio": "",
+      "video": ""
+    },
+    {
+      "slug": "commodore-64",
+      "kategorija": "racunari",
+      "naziv": "Commodore 64",
+      "godina": "1982",
+      "opis": "Najprodavaniji kućni računar svih vremena, poznat po SID zvučnom čipu i bogatoj biblioteci igara i demo scene.",
+      "slika": "/art/card-racunari.svg",
+      "audio": "",
+      "video": ""
+    },
+    {
+      "slug": "zx-spectrum",
+      "kategorija": "racunari",
+      "naziv": "ZX Spectrum",
+      "godina": "1982",
+      "opis": "Pristupačni britanski kućni računar sa prepoznatljivim gumenim tasterima i duginim spektrom na kućištu. Učitao je hiljade programa sa običnih audio kaseta.",
+      "slika": "/art/card-racunari.svg",
+      "audio": "",
+      "video": ""
+    },
+    {
       "slug": "galaksija",
       "kategorija": "racunari",
       "naziv": "Galaksija",
@@ -170,11 +200,71 @@
       "video": ""
     },
     {
+      "slug": "tetris",
+      "kategorija": "igre",
+      "naziv": "Tetris",
+      "godina": "1984",
+      "opis": "Logička slagalica Alekseja Pažitnova zasnovana na tetrominima koja je osvojila svet na računarima i prenosivim konzolama.",
+      "slika": "/art/card-igre.svg",
+      "audio": "",
+      "video": ""
+    },
+    {
+      "slug": "super-mario-bros",
+      "kategorija": "igre",
+      "naziv": "Super Mario Bros.",
+      "godina": "1985",
+      "opis": "Platformska igra koja je definisala bočno skrolovanje, dizajn nivoa i oživela tržište kućnih konzola širom sveta.",
+      "slika": "/art/card-igre.svg",
+      "audio": "",
+      "video": ""
+    },
+    {
+      "slug": "doom",
+      "kategorija": "igre",
+      "naziv": "DOOM",
+      "godina": "1993",
+      "opis": "Pionirska pucačina iz prvog lica za PC koja je popularizovala 3D teksturisane prostore, mrežno igranje i modovanje nivoa.",
+      "slika": "/art/card-igre.svg",
+      "audio": "",
+      "video": ""
+    },
+    {
       "slug": "sony-walkman-tps-l2",
       "kategorija": "uredjaji",
       "naziv": "Sony Walkman TPS-L2",
       "godina": "1979",
       "opis": "Prvi prenosivi kasetni plejer za lično slušanje muzike u pokretu. Promenio je način na koji ljudi doživljavaju zvuk u javnom prostoru.",
+      "slika": "/art/card-uredjaji.svg",
+      "audio": "",
+      "video": ""
+    },
+    {
+      "slug": "commodore-1541",
+      "kategorija": "uredjaji",
+      "naziv": "Commodore 1541",
+      "godina": "1982",
+      "opis": "Disketna jedinica za 5,25-inčne diskete koja je zamenila sporo učitavanje sa kaseta i postala neizostavan deo Commodore 64 sistema.",
+      "slika": "/art/card-uredjaji.svg",
+      "audio": "",
+      "video": ""
+    },
+    {
+      "slug": "nintendo-game-boy",
+      "kategorija": "uredjaji",
+      "naziv": "Nintendo Game Boy",
+      "godina": "1989",
+      "opis": "Prenosiva konzola sa zamenljivim kertridžima i izuzetnim trajanjem baterije koja je igre prenela u džep svake generacije.",
+      "slika": "/art/card-uredjaji.svg",
+      "audio": "",
+      "video": ""
+    },
+    {
+      "slug": "sound-blaster-16",
+      "kategorija": "uredjaji",
+      "naziv": "Sound Blaster 16",
+      "godina": "1992",
+      "opis": "16-bitna zvučna kartica za PC koja je donela kvalitetan digitalni zvuk, govor i muziku u multimedijalne programe i igre devedesetih.",
       "slika": "/art/card-uredjaji.svg",
       "audio": "",
       "video": ""
