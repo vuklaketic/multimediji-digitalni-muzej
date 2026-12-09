@@ -147,7 +147,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .exhibit-frame{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
 .exhibit-frame-tags{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center}
 .exhibit-image-wrap{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;padding:24px 0}
-.exhibit-image{width:100%;max-width:420px;height:auto;object-fit:contain}
+.exhibit-image{width:100%;max-width:420px;height:auto;object-fit:contain;border-radius:12px}
 .exhibit-info{display:flex;flex-direction:column;gap:16px}
 .exhibit-title{font-size:clamp(38px,5vw,64px);line-height:1.03;letter-spacing:-.05em;font-weight:700}
 .exhibit-desc{font-size:18px;line-height:28px;color:var(--dim)}
@@ -171,7 +171,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .filter-btn.is-active{background:var(--lime);color:var(--bg);border-color:var(--lime);font-weight:700}
 .zbirka-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .zbirka-thumb{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:36px 24px 20px}
-.zbirka-img{max-width:100%;max-height:150px;width:auto;height:auto;object-fit:contain;transition:transform .35s}
+.zbirka-img{max-width:100%;max-height:150px;width:auto;height:auto;object-fit:contain;border-radius:10px;transition:transform .35s}
 .card:hover .zbirka-img{transform:scale(1.06)}
 
 .chrono-list{list-style:none;display:flex;flex-direction:column;gap:20px;border-left:1px solid var(--line);padding-left:28px;margin-left:8px}
@@ -181,7 +181,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .chrono-card{display:grid;grid-template-columns:140px 1fr auto;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;transition:border-color .2s,transform .2s}
 .chrono-card:hover{border-color:#4a554a;transform:translateY(-2px)}
 .chrono-thumb{border-radius:12px;height:96px;display:flex;align-items:center;justify-content:center;padding:12px;overflow:hidden}
-.chrono-img{max-width:100%;max-height:76px;width:auto;height:auto;object-fit:contain}
+.chrono-img{max-width:100%;max-height:76px;width:auto;height:auto;object-fit:contain;border-radius:8px}
 .chrono-body{display:flex;flex-direction:column;gap:6px}
 .chrono-body h2{font-size:24px;letter-spacing:-.02em}
 .chrono-arrow{font-size:22px}
