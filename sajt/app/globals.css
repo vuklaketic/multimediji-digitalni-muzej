@@ -73,7 +73,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .card-title h3{font-size:32px;letter-spacing:-.03em;line-height:38px}
 .card-title span{font-size:24px}
 .card-body>p:last-child{font-size:15px;line-height:23px}
-.idx{display:flex;justify-content:space-between;margin-top:32px}
+.idx{display:flex;justify-content:space-between;margin-top:56px}
 
 .featured{padding-top:34px;padding-bottom:34px}
 .feat{display:grid;grid-template-columns:568px 1fr;background:#251a3b;border-radius:20px;overflow:hidden;min-height:418px}
