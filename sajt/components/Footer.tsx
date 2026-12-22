@@ -6,8 +6,6 @@ const FOOTER_HREFS: Record<string, string> = {
   Izložbe: "/#izlozba",
   "O projektu": "/#top",
   "Doprinesi zbirci": "/#doprinos",
-  Srpski: "/",
-  English: "/",
 };
 
 export default function Footer() {
@@ -19,7 +17,7 @@ export default function Footer() {
           <p className="foot-brand">{data.museum.name}</p>
           <p className="dim">{data.museum.tagline}</p>
         </div>
-        {f.columns.map((c) => (
+        {f.columns.filter((c) => !c.links.some((l) => l === "Srpski" || l === "English")).map((c) => (
           <div key={c.title} className="foot-col">
             <p className="mono acc">{c.title}</p>
             {c.links.map((l) => (

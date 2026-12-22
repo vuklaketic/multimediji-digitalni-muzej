@@ -21,6 +21,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .nav::after{content:"";position:absolute;left:80px;right:80px;bottom:0;height:1px;background:var(--line)}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:23px;letter-spacing:-.04em}
 .menu{display:flex;gap:36px;font-size:15px}
+.nav-spacer{width:100px;flex:none}
+@media (max-width:700px){.nav-spacer{display:none}}
 .menu a{transition:color .2s}.menu a:hover{color:var(--lime)}
 .lang{display:flex;gap:10px;border:1px solid var(--line);border-radius:6px;padding:8px 13px;font-size:13px}
 
@@ -193,6 +195,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .form-row{display:flex;flex-direction:column;gap:8px;width:100%}
 .form-split{display:grid;grid-template-columns:1fr 1fr;gap:16px;width:100%}
 .form-input{width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-family:inherit;font-size:15px}
+select.form-input{appearance:none;-webkit-appearance:none;padding-right:44px;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none' stroke='%23a7ff4f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;background-size:12px 8px}
 .form-input:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
 @media (max-width:700px){.form-split{grid-template-columns:1fr}.suggest-card{padding:22px}}
 .mobile-menu{display:none}

@@ -15,10 +15,7 @@ export default function Nav() {
             <Link key={n.href} href={n.href}>{n.label}</Link>
           ))}
         </nav>
-        <div className="lang mono" aria-label="Jezik">
-          <span className="acc">SR</span>
-          <span className="dim">/ EN</span>
-        </div>
+        <span className="nav-spacer" aria-hidden="true" />
       </header>
       <nav className="mobile-menu wrap" aria-label="Mobilna navigacija">
         {data.nav.map((n) => (
